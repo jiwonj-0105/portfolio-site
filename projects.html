@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | JANG JIWON</title>
+    <meta name="description" content="張 支愿（ジャン ジウォン）の制作プロジェクト">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <h1 class="logo"><a href="index.html">JANG JIWON</a></h1>
+            <nav class="nav">
+                <a href="index.html">About</a>
+                <a href="projects.html">Projects</a>
+                <a href="#test-demo">Demo</a>
+                <a href="https://github.com/jiwonj-0105" target="_blank">GitHub</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="projects-main">
+        <section class="page-title">
+            <p class="label">Projects</p>
+            <h2>作るだけでなく、確かめながら改善する。</h2>
+            <p>
+                制作物ごとに、背景・機能・工夫した点・検証内容を整理しました。
+                実装だけでなく、入力や状態の違いによって動作がどう変わるかを確認しています。
+            </p>
+        </section>
+
+        <section id="test-demo" class="test-demo">
+            <div class="demo-text">
+                <p class="label">Validation Demo</p>
+                <h2>入力チェックの考え方</h2>
+                <p>
+                    入出金管理プログラムで実装した入力チェックの考え方を、
+                    簡単なデモとして再現しました。
+                    空欄・文字入力・正常入力の違いを確認できます。
+                </p>
+            </div>
+
+            <div class="demo-box">
+                <label for="demoAmount">金額</label>
+                <input type="text" id="demoAmount" placeholder="例：1000">
+                <button id="demoButton">確認する</button>
+                <p id="demoResult" class="demo-result">ここに確認結果が表示されます。</p>
+            </div>
+        </section>
+
+        <section class="project-detail">
+            <div class="project-heading">
+                <p class="project-number">Project 01</p>
+                <h2>入出金管理プログラム</h2>
+                <p class="tech">Java / Swing</p>
+            </div>
+
+            <div class="project-grid">
+                <button class="image-button" type="button">
+                    <img src="images/account-book.png" alt="入出金管理プログラムの画面" class="project-image">
+                    <span>クリックで拡大</span>
+                </button>
+
+                <div class="project-summary">
+                    <h3>このプロジェクトで意識したこと</h3>
+                    <ul>
+                        <li>入力ミスを防ぐこと</li>
+                        <li>データが消えないように保存すること</li>
+                        <li>入金・出金を分けて見やすくすること</li>
+                        <li>修正後も正しく反映されるか確認すること</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="project-content">
+                <h3>概要</h3>
+                <p>Java Swingを用いて、入金・出金データを管理するGUIアプリケーションを作成しました。</p>
+
+                <h3>背景</h3>
+                <p>
+                    手作業で記録を管理する場合、入力ミスやデータの消失が発生する可能性があるため、
+                    データを保存し、再起動後も保持できる仕組みを意識して制作しました。
+                </p>
+
+                <h3>主な機能</h3>
+                <ul>
+                    <li>入金 / 出金の登録</li>
+                    <li>入出金データの保存および読み込み</li>
+                    <li>入力値のバリデーション</li>
+                    <li>入金 / 出金の分離表示</li>
+                    <li>現在残高の表示</li>
+                </ul>
+
+                <h3>工夫した点</h3>
+                <p>
+                    入力内容の確認やデータの整合性を意識し、
+                    誤入力や不整合が発生しないよう検証を行いながら実装しました。
+                    また、プログラム終了後もデータが保持されるよう、保存および読み込み処理を実装しました。
+                </p>
+
+                <h3>テスト・検証</h3>
+                <ul>
+                    <li>正常系および異常系の入力確認</li>
+                    <li>データ保存および再読み込みの動作確認</li>
+                    <li>入力値に対するバリデーションの確認</li>
+                </ul>
+
+                <a href="https://github.com/jiwonj-0105/java-portfolio-projects/tree/main/Account" class="text-link" target="_blank">GitHubでコードを見る</a>
+            </div>
+        </section>
+
+        <section class="project-detail">
+            <div class="project-heading">
+                <p class="project-number">Project 02</p>
+                <h2>信号機シミュレーション</h2>
+                <p class="tech">Java / Swing</p>
+            </div>
+
+            <div class="project-grid">
+                <button class="image-button" type="button">
+                    <img src="images/traffic-light.png" alt="信号機シミュレーションの画面" class="project-image">
+                    <span>クリックで拡大</span>
+                </button>
+
+                <div class="project-summary">
+                    <h3>このプロジェクトで意識したこと</h3>
+                    <ul>
+                        <li>状態ごとの動作を分けること</li>
+                        <li>通常時と問題発生時の処理を分けること</li>
+                        <li>再開時に安全のため全赤を挟むこと</li>
+                        <li>表示と状態が一致しているか確認すること</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="project-content">
+                <h3>概要</h3>
+                <p>Java Swingを用いて、交差点の信号状態と問題発生時の赤点滅を再現するシミュレーションを作成しました。</p>
+
+                <h3>背景</h3>
+                <p>
+                    状態ごとの動作切り替えや、問題発生時の例外的な動作を整理して実装する練習として制作しました。
+                </p>
+
+                <h3>主な機能</h3>
+                <ul>
+                    <li>南北 / 東西方向の信号切り替え</li>
+                    <li>青 → 黄 → 全赤 → 次方向への遷移</li>
+                    <li>問題発生時の赤点滅</li>
+                    <li>再開時の全赤からの復帰</li>
+                </ul>
+
+                <h3>工夫した点</h3>
+                <p>
+                    状態をenumで管理し、現在の状態に応じて表示とタイマー処理を切り替えるようにしました。
+                    また、問題発生時には通常サイクルを停止し、再開時には安全のため全赤を挟むようにしました。
+                </p>
+
+                <h3>テスト・検証</h3>
+                <ul>
+                    <li>各方向の信号表示確認</li>
+                    <li>問題発生ボタン押下時の赤点滅確認</li>
+                    <li>再開時に全赤を挟んで通常サイクルへ戻ることの確認</li>
+                </ul>
+
+                <a href="https://github.com/jiwonj-0105/java-portfolio-projects/tree/main/TrafficLight" class="text-link" target="_blank">GitHubでコードを見る</a>
+            </div>
+        </section>
+
+        <section class="project-detail">
+            <div class="project-heading">
+                <p class="project-number">Project 03</p>
+                <h2>MION 紹介サイト</h2>
+                <p class="tech">HTML / CSS / JavaScript / Three.js</p>
+            </div>
+
+            <div class="project-grid">
+                <button class="image-button" type="button">
+                    <img src="images/mion.png" alt="MION紹介サイトの画面" class="project-image">
+                    <span>クリックで拡大</span>
+                </button>
+
+                <div class="project-summary">
+                    <h3>このプロジェクトで意識したこと</h3>
+                    <ul>
+                        <li>初めて見る人にも伝わる構成</li>
+                        <li>展示用として分かりやすい画面</li>
+                        <li>アプリの体験イメージを補う表現</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="project-content">
+                <h3>概要</h3>
+                <p>学校の展示作品として制作した温泉アプリ「MION」を紹介するWebサイトを制作しました。</p>
+
+                <h3>背景</h3>
+                <p>
+                    アプリの体験イメージを、展示を見に来た人にも分かりやすく伝えるために制作しました。
+                </p>
+
+                <h3>工夫した点</h3>
+                <p>
+                    初めて見る人でも理解しやすいよう、ストーリー性のある構成を意識しました。
+                    また、展示用サイトとして視覚的に分かりやすくなるようデザインを調整しました。
+                </p>
+
+                <h3>課題・改善点</h3>
+                <ul>
+                    <li>コードの整理</li>
+                    <li>レスポンシブ対応の改善</li>
+                    <li>UI/UXの見直し</li>
+                </ul>
+
+                <p class="note">※ 画面イメージのみ掲載しています。</p>
+            </div>
+        </section>
+
+        <section class="project-detail">
+            <div class="project-heading">
+                <p class="project-number">Project 04</p>
+                <h2>3Dインタラクティブサイト</h2>
+                <p class="tech">HTML / CSS / JavaScript / Three.js</p>
+            </div>
+
+            <div class="project-grid">
+                <button class="image-button" type="button">
+                    <img src="images/3d-site.png" alt="3Dインタラクティブサイトの画面" class="project-image">
+                    <span>クリックで拡大</span>
+                </button>
+
+                <div class="project-summary">
+                    <h3>このプロジェクトで意識したこと</h3>
+                    <ul>
+                        <li>2Dより分かりやすい案内表現</li>
+                        <li>視点移動のしやすさ</li>
+                        <li>直感的に操作できる構成</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="project-content">
+                <h3>概要</h3>
+                <p>駅構内を3Dで表現し、従来の2D案内図より視覚的に分かりやすくすることを目的としたサイトを制作しました。</p>
+
+                <h3>工夫した点</h3>
+                <p>
+                    ユーザーが直感的に操作できるように構成を設計しました。
+                    また、視点の移動や操作のしやすさを意識しながら調整を行いました。
+                </p>
+
+                <h3>課題・改善点</h3>
+                <ul>
+                    <li>操作性の改善</li>
+                    <li>パフォーマンスの最適化</li>
+                </ul>
+
+                <p class="note">※ 画面イメージのみ掲載しています。</p>
+            </div>
+        </section>
+    </main>
+
+    <div class="modal" id="imageModal" aria-hidden="true">
+        <button class="modal-close" id="modalClose" type="button">×</button>
+        <img src="" alt="" id="modalImage">
+    </div>
+
+    <footer class="footer">
+        <small>&copy; 2026 JANG JIWON</small>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
